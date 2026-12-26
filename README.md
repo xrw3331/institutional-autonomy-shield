@@ -1,19 +1,24 @@
-# Institutional Autonomy Shield (Public-Domain CC0)
+# Institutional Autonomy Shield `v2.0` — 50-State U.S. & International (`CC0-1.0`)
 
-**A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI and anti-baiting citizen toolkit.**
+**A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI and anti-baiting citizen toolkit covering all 50 U.S. states, DC/territories, EU/EEA, UK, Canada, Australia/NZ, and `UN CRPD` jurisdictions.**
 
 Live offline-ready web app: **https://xrw3331.github.io/institutional-autonomy-shield/**
 
-## Why This Exists
-As institutions adopt **ambient AI clinical scribes**, automated `IEP` justification mills, and clipped `"moment-of-reaction"` video/incident reporting, vulnerable patients, students, and benefit recipients need **pre-event, machine-verifiable statutory shields** rather than post-hoc arguments:
+## Included Blank Zero-PII Templates (`7` Tabs)
+1. **U.S. 50-State Universal Federal Floor (`templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md`):** `PSDA` (`42 U.S.C. § 1395cc(f)`), `CMS` (`42 CFR §§ 482.13, 482.24`), `HIPAA`, `HCBS` lockable doors (`42 CFR § 441.301(c)(4)(vi)(B)`), `57`-jurisdiction `PAIMI/PADD` `P&A` escalation, and the **all-party audio wiretap OPSEC matrix** (`14` jurisdictions flagged).
+2. **International `EU/UK/CA/AU/CRPD` Pack (`templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md`):**
+   - **EU/EEA:** `GDPR Art. 15` (*Pankki S* `C-579/21` audit logs + *FT v. DW* `C-307/22` free copy), `EU AI Act` (`Art. 5, 12, 50`), `ECHR Art. 8`.
+   - **UK:** `MCA 2005 ss. 24–26 ADRT` + `MHA 2025 (c. 33)` `ACD`/Nominated Person/`IMHA` + `UK GDPR` `SAR`.
+   - **Canada:** *Starson v. Swayze* (`2003 SCC 32`), `PHIPA` lock-box & audit logs (`O. Reg. 329/04 s. 6.2`).
+   - **Australia / NZ:** `NDIS Restrictive Practices Rules 2018`, `Vic. MHWA 2022` Advance Statement, `APP 12/13`.
+   - **Global:** `UN CRPD` Articles `12, 14, 15, 17, 19`.
+3. **NY & IL Psychiatric `PAD` + Binary-Ultimatum Duress Voidance** (`templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md`).
+4. **`ASTM E2147-18` EHR & Ambient-AI-Scribe Raw-Input Audit Demand + `T-60m` Hold** (`templates/astm-e2147-ambient-ai-scribe-audit-demand.md`).
+5. **K-12 `IDEA` Anti-Baiting `MDR` (`34 CFR § 300.530(e)(1)(ii)`) & Age-18 `SDMA` Shield** (`templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md`).
+6. **Payday / Gift-Money Financial-Extortion & Paid-Acuity Conflict Freeze** (`templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md`).
+7. **Printable Zero-Battery Statutory Wallet Card** (`templates/printable-zero-battery-wallet-card.md`).
 
-1. **Pre-Crisis Psychiatric Advance Directive (`PAD`) & Binary-Ultimatum Duress Voidance (`NY` / `IL`):** Blank template covering `NY PHL §§ 2981–2982` / *Rivers v. Katz* (`67 N.Y.2d 485`) and `755 ILCS 43/75` + `45/4-10`, categorical medication refusals, voiding coerced `"pick Drug A or Drug B"` discharge ultimatums without `MHLS`/`IGAC` counsel, and documenting autonomic sensory-meltdown differentiation (`DSM-5-TR F84.0`).
-2. **`ASTM E2147-18` EHR & Ambient-AI-Scribe Raw-Input Audit Demand + `T-60m` `WORM` Hold:** Blank `45 CFR §§ 164.312(b), 164.524, 164.526` + `NY MHL § 33.16` + `740 ILCS 110/4` notice demanding copy-forward flags, **raw ambient-AI-scribe audio/ASR transcripts/prompts**, and full **`T-60m` to `T+15m` pre-incident totality preservation** (*Barnes v. Felix*, `605 U.S. 73 [2025]`; `FRCP 37(e)`).
-3. **K-12 `IDEA` Anti-Baiting `MDR` Defense & Age-18 `SDMA` Transition Shield:** Blank `34 CFR § 300.530(e)(1)(ii)` Manifestation Determination (`IEP`-failure direct-result defense against `1:1` aide provocation) and `34 CFR § 300.320(c)` transfer-of-rights Supported Decision-Making (`SDMA`) anti-guardianship checklist.
-4. **Payday / Gift-Money Financial-Extortion & Paid-Acuity Conflict Freeze:** Blank `18 U.S.C. § 1383a(a)(4)` / `42 U.S.C. § 408(a)(5)` representative-payee misuse audit and collateral-input conflict-of-interest notice barring financially conflicted relatives or per-diem operators from driving uncorroborated "instability" claims.
-5. **Printable Zero-Battery Statutory Wallet Card:** High-contrast cut-out card combining *Caniglia v. Strom* (`593 U.S. 194`), *Barnes v. Felix* (`605 U.S. 73`), `ADA` written-only notice, and `PAD` refusal summary — kept separate from any smartphone.
-
-## Companion Shelter Rights Kit
+## Companion Kit
 - **NYC Shelter Rights, `$0` *Butler* Single-Room Transfer & `T-60m` Guard-Liability Kit:** https://xrw3331.github.io/nyc-shelter-rights-kit/
 
-*Public-domain (`CC0-1.0`) general statutory information and blank self-help templates only — not individualized legal or medical advice. Fill in `[BRACKETED]` fields offline; consult licensed counsel for jurisdiction-specific advice or prior to filing administrative human-rights complaints carrying election-of-remedies bars.*
+*Public-domain (`CC0-1.0`) general statutory information and blank self-help templates only — not individualized legal or medical advice. Verify state/national witnessing and audio-recording statutes locally before signing or recording.*

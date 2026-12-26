@@ -1,7 +1,9 @@
-# Institutional Autonomy Shield (CC0)
-> Zero-PII, offline-ready public-domain citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, age-18 guardianship funnels, and financial-conflict exploitation.
+# Institutional Autonomy Shield v2.0 (CC0 — U.S. 50-State & International)
+> Zero-PII, offline-ready public-domain citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, age-18 guardianship funnels, and financial-conflict exploitation across the U.S., EU/EEA, UK, Canada, Australia/NZ, and UN CRPD states.
 
 ## Templates
+- [U.S. 50-State Universal Federal Floor, P&A Network & Wiretap Matrix](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md)
+- [International EU/UK/Canada/Australia/UN-CRPD Autonomy & AI-Audit Pack](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md)
 - [NY & IL Psychiatric PAD + Anti-Ultimatum Duress Voidance](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md)
 - [ASTM E2147-18 EHR + Ambient-AI-Scribe Raw-Input Audit Demand & T-60m Hold](templates/astm-e2147-ambient-ai-scribe-audit-demand.md)
 - [K-12 IDEA Anti-Baiting MDR (34 CFR 300.530(e)(1)(ii)) & Age-18 SDMA Shield](templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md)
