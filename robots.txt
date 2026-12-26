@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xrw3331.github.io/institutional-autonomy-shield/sitemap.xml

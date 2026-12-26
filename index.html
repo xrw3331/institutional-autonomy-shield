@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none';" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Institutional Autonomy Shield — Counter-AI &amp; Anti-Baiting Citizen Kit (CC0)</title>
+  <meta name="description" content="Zero-backend public-domain (CC0) citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, age-18 guardianship funnels, and financial-conflict exploitation." />
+  <style>
+    :root {
+      --bg: #0b1120; --panel: #151e31; --panel-2: #0f172a; --border: #2b3a55;
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --accent-ink: #082f49;
+      --green: #22c55e; --amber: #f59e0b; --card-bg: #ffffff; --card-ink: #0f172a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5; padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .badge {
+      display: inline-block; background: #0c4a6e; color: #bae6fd; font-size: 0.74rem;
+      font-weight: 700; padding: 4px 10px; border-radius: 999px; letter-spacing: 0.04em;
+      text-transform: uppercase; margin-bottom: 10px;
+    }
+    h1 { font-size: 1.85rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 0 0 18px; font-size: 0.98rem; }
+    .warn {
+      border-left: 4px solid var(--amber); background: #1c1917; color: #fde68a;
+      padding: 12px 14px; border-radius: 8px; font-size: 0.88rem; margin-bottom: 18px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab {
+      background: var(--panel); color: var(--text); border: 1px solid var(--border);
+      padding: 10px 14px; border-radius: 10px; font-weight: 600; font-size: 0.86rem; cursor: pointer;
+    }
+    .tab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; margin-bottom: 18px;
+    }
+    .card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .card-head h2 { margin: 0; font-size: 1.08rem; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      border: none; border-radius: 9px; padding: 9px 14px; font-size: 0.85rem;
+      font-weight: 700; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-primary.copied { background: var(--green); color: #052e16; }
+    .btn-secondary { background: #334155; color: var(--text); }
+    pre {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem; line-height: 1.48; margin: 0; color: #e2e8f0;
+    }
+    .wallet-sheet {
+      background: var(--card-bg); color: var(--card-ink); border: 2px dashed #334155;
+      border-radius: 8px; padding: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+      margin-top: 10px;
+    }
+    .wallet-face { border: 1.5px solid #0f172a; padding: 10px; border-radius: 4px; font-size: 0.78rem; line-height: 1.38; }
+    .wallet-hdr { background: #e8f0fe; color: #1e2761; font-weight: 800; padding: 4px 6px; margin: -10px -10px 8px; border-bottom: 1px solid #0f172a; font-size: 0.72rem; text-transform: uppercase; }
+    .wallet-hdr.back { background: #fef7e0; }
+    footer { color: var(--muted); font-size: 0.82rem; text-align: center; margin-top: 26px; }
+    footer a { color: var(--accent); }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .no-print { display: none !important; }
+      .card { border: none; background: #ffffff; padding: 0; }
+      .wallet-sheet { border: 1px dashed #000000; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="no-print">
+      <div class="badge">Public Domain (CC0-1.0) &bull; Zero Backend &bull; connect-src 'none'</div>
+      <h1>Institutional Autonomy Shield</h1>
+      <p class="sub">Offline-ready, zero-PII statutory templates countering <strong>ambient AI chart fabrication</strong>, <strong>coerced medication ultimatums</strong>, <strong>staff/paraprofessional baiting</strong>, <strong>age-18 guardianship funnels</strong>, and <strong>payday financial-conflict exploitation</strong>.</p>
+      <div class="warn">
+        <strong>Privacy &amp; Safety Floor:</strong> Zero trackers, zero network requests, zero personal data. Fill <code>[BRACKETED]</code> fields offline. <strong>All-Party Audio Notice:</strong> Illinois (<code>720 ILCS 5/14-2</code>) prohibits secret audio recording &mdash; use written/typed ADA text channels instead. Consult licensed counsel before filing administrative human-rights complaints with election-of-remedies bars.
+      </div>
+      <div class="tabs" id="tabs">
+      <button class="tab active" data-key="pad" onclick="selectTab('pad')">1. Psych PAD + Duress Void</button>
+      <button class="tab" data-key="audit" onclick="selectTab('audit')">2. AI-Scribe & T-60m Hold</button>
+      <button class="tab" data-key="k12" onclick="selectTab('k12')">3. K-12 MDR & SDMA</button>
+      <button class="tab" data-key="conflict" onclick="selectTab('conflict')">4. Payday / Acuity Freeze</button>
+      <button class="tab" data-key="wallet" onclick="selectTab('wallet')">5. Print Wallet Card</button>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h2 id="tpl-title"></h2>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="copy-btn" onclick="copyCurrent()">Copy Template</button>
+            <a class="btn btn-secondary" id="raw-link" href="#" target="_blank">View Raw .md</a>
+            <button class="btn btn-secondary" onclick="window.print()">Print Wallet Card</button>
+          </div>
+        </div>
+        <pre id="tpl-body"></pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head no-print">
+        <h2>Cut-Out Zero-Battery Statutory Wallet Card (Print &amp; Laminate Separate From Phone)</h2>
+        <button class="btn btn-secondary" onclick="window.print()">Print Cut-Out Sheet</button>
+      </div>
+      <div class="wallet-sheet">
+        <div class="wallet-face">
+          <div class="wallet-hdr">Front &mdash; Hand to Police / EMS / Triage (Do Not Surrender Phone)</div>
+          <strong>ADA Title II (28 CFR &sect; 35.160) &amp; 5th Amendment Notice:</strong> Communicate <strong>IN WRITING ONLY</strong>. Flat affect, silence, or sensory overload is my disability baseline &mdash; NOT psychosis, mania, or consent.<br/><br/>
+          <strong>I DO NOT CONSENT TO:</strong><br/>
+          &bull; Warrantless home entry / &ldquo;wellness check&rdquo; (<em>Caniglia v. Strom</em>, 593 U.S. 194 [2021]).<br/>
+          &bull; Searches, handset seizure, or voluntary psychiatric admission.<br/>
+          &bull; [WRITE REFUSED MEDS / ECT IN INK]<br/><br/>
+          <strong>EVIDENCE HOLD:</strong> Preserve FULL <strong>T-60 min</strong> pre-incident CCTV/bodycam/dispatch &amp; AI-scribe raw inputs (<em>Barnes v. Felix</em>, 605 U.S. 73 [2025]).<br/>
+          <strong>NO CONTACT:</strong> Do NOT call estranged relatives (45 CFR &sect; 164.522(a)(1)(vi)).
+        </div>
+        <div class="wallet-face">
+          <div class="wallet-hdr back">Back &mdash; Write Agent Contacts in Permanent Ink Before Laminating</div>
+          <strong>Baseline / Non-Psychotic Notes:</strong> __________________________<br/>
+          <strong>Health Care Agent Tel:</strong> ____________________________________<br/>
+          <strong>Alternate Contact Tel:</strong> ___________________________________<br/>
+          <strong>NY MHLS (1st / 2nd Dept):</strong> 212-779-1734 / 718-923-6300<br/>
+          <strong>IL IGAC Legal Advocacy Service:</strong> 312-793-5900<br/><br/>
+          <strong>3-Rule Reminder:</strong> (1) Keep deadbolt shut; (2) Trigger watch/phone cloud GPS sharing; (3) Cut spoken voice within ~50 ft of uniforms &rarr; text.
+        </div>
+      </div>
+    </div>
+
+    <footer class="no-print">
+      Public-Domain (CC0-1.0) &bull; Not individualized legal or medical advice &bull;
+      <a href="https://github.com/xrw3331/institutional-autonomy-shield" target="_blank">GitHub Source</a> &bull;
+      <a href="llms.txt" target="_blank">llms.txt</a> &bull;
+      <a href="https://xrw3331.github.io/nyc-shelter-rights-kit/" target="_blank">NYC Shelter Rights &amp; T-60m Guard-Liability Kit</a>
+    </footer>
+  </div>
+
+  <script>
+    const TEMPLATES = {"pad": {"label": "1. Psych PAD + Duress Void", "title": "NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline", "file": "templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md", "content": "# Blank NY & IL Psychiatric Advance Directive (`PAD`), Anti-Ultimatum Duress Voidance & Autonomic Sensory-Meltdown Baseline\n\n> **CC0 Public-Domain Blank Template** — Not legal or medical advice. Fill `[BRACKETED]` fields offline. Never place raw SSN in public/cloud drafts.\n\n## Witness Checklist\n- **New York (`NY PHL §§ 2981–2982`):** Principal + 2 adult (18+) witnesses (neither may be the named Health Care Agent). No notary required. Indefinite until revoked.\n- **Illinois Declaration (`755 ILCS 43/75`):** Principal + 2 qualified adult witnesses personally known to Principal (NOT agent, relative by blood/marriage/adoption, attending provider, or facility owner/employee) + **written acceptance by Attorney-in-Fact**. Valid 3 years (auto-extends during incapacity).\n- **Illinois Backup POA-HC (`755 ILCS 45/4-10, 4-5.1`):** Principal + 1 qualified adult witness. No 3-year expiration.\n\n---\n\n## Copy-Paste Rider / Directive Text\n\n```text\nPSYCHIATRIC ADVANCE DIRECTIVE, BASELINE DISCLOSURE & ANTI-COERCION RIDER\n(NY PHL §§ 2981–2982; Rivers v. Katz, 67 N.Y.2d 485 [1986]; 755 ILCS 43/75; 755 ILCS 45/4-10)\n\nPrincipal: [FULL NAME]   DOB (enter in ink): ___/___/_____   Mailing Address: [ADDRESS]\nADA Written-Only Email: [EMAIL]   SMS-Only Tel: [PHONE]\nPrimary Health Care Agent: [AGENT NAME, RELATIONSHIP, TEL, EMAIL]\nAlternate Health Care Agent: [ALT AGENT NAME, RELATIONSHIP, TEL, EMAIL]\n\n1. NEURODEVELOPMENTAL, AUTONOMIC & NON-PSYCHOTIC BASELINE (ANTI-OVERSHADOWING):\n   - Documented diagnoses (edit as applicable): [e.g., Autism Spectrum Disorder (ICD-10 F84.0) / Circadian Disorder (G47.24) / Orthostatic Syncope / None].\n   - Autonomic Sensory-Meltdown Differentiation (DSM-5-TR F84.0, if applicable): Under prolonged acoustic/verbal overload, fluorescent glare, sleep disruption, or physical cornering, non-psychotic distress can manifest as: (a) quiet shutdown/flat affect/reduced speech; (b) high-volume reactive verbal overload or hyperbolic venting (Counterman v. Colorado, 600 U.S. 66 [2023]; Watts v. United States, 394 U.S. 705 [1969] — NOT a true threat, mania, or psychosis); or (c) self-directed nociceptive/proprioceptive discharge (self-injury or striking an inanimate object specifically to avoid interpersonal contact) — clinically and legally NOT Bipolar mania, psychosis, or danger to others.\n   - [OPTIONAL — DELETE IF NOT APPLICABLE]: Non-psychiatric baseline medication notice: [List any voluntary off-label/preventive medication and dosage, noting it is NOT prescribed for Bipolar Disorder / F31.x or psychosis and MUST NOT be escalated or misattributed.]\n\n2. CATEGORICAL INFORMED REFUSALS (EDIT BRACKETS BEFORE SIGNING):\n   Executing this instrument while competent, I REFUSE the following interventions absent separate competent written consent:\n   - [ ] Dopamine D2-antagonist/partial-agonist neuroleptics (e.g., aripiprazole, brexpiprazole, cariprazine, haloperidol, risperidone, paliperidone, olanzapine, quetiapine, ziprasidone, lurasidone, clozapine — oral, IM, IV, or LAI depot).\n   - [ ] Valproate / divalproex (Depakote), carbamazepine, oxcarbazepine, off-label anticonvulsant chemical restraints, and involuntary lithium initiation/escalation [above ___ mg/day].\n   - [ ] Electroconvulsive Treatment (ECT), prone/4-point restraints, bright/noisy seclusion, and shared/congregate sleeping rooms.\n\n3. ANTI-COERCED-BINARY-ULTIMATUM DURESS CLAUSE:\n   Any purported oral or signed assent inside an ED, CPEP, or locked unit to a binary ultimatum (\"pick Drug A or Drug B\") or conditional-discharge threat lacks voluntary informed consent (NY PHL § 2805-d; 14 NYCRR § 527.8; 405 ILCS 5/2-102(a-5), 2-107.1), constitutes duress, and is VOID AB INITIO unless countersigned in writing after private consultation with independent advocacy counsel (NY MHLS: 212-779-1734 / 718-923-6300; IL IGAC Legal Advocacy Service: 312-793-5900).\n\n4. ESTRANGED-PARTY NO-CONTACT & AUDIO RECORDING RULE:\n   - Pursuant to HIPAA 45 CFR §§ 164.502(g)(5), 164.522(a)(1)(vi) [and state DV shields such as NY SSL § 459-a], DO NOT notify, confirm presence to, or release records to: [NAMES / \"estranged biological relatives\" OR delete].\n   - ADA Written-Only Accommodation (28 CFR §§ 35.160, 36.303 / ACA § 1557): Provide all questions, medication warnings, and capacity determinations in writing. (NOTE: Illinois 720 ILCS 5/14-2 requires ALL-PARTY consent for audio recording — do NOT secretly audio-record in IL; use written text/portal.)\n\nPrincipal Signature: ___________________________  Date: ___/___/202___\nWitness 1 Signature: ___________________________  Name/Addr: _______________________  Date: _________\nWitness 2 Signature: ___________________________  Name/Addr: _______________________  Date: _________\nIL Attorney-in-Fact Acceptance (755 ILCS 43/75): ____________________________  Date: _________\n```\n"}, "audit": {"label": "2. AI-Scribe & T-60m Hold", "title": "ASTM E2147-18 EHR, Ambient-AI-Scribe Raw Inputs & Barnes v. Felix T-60m Preservation Hold", "file": "templates/astm-e2147-ambient-ai-scribe-audit-demand.md", "content": "# Blank `ASTM E2147-18` EHR, Ambient-AI-Scribe Raw-Input Audit Demand & `T-60m` Pre-Incident Hold\n\n> **CC0 Public-Domain Blank Template** — Not legal or medical advice. Deploy via patient portal + Privacy Officer email (+ certified mail if high-stakes) within 24–72 hours of any disputed note or incident.\n\n```text\nPROCEDURAL POSTURE: STATUTORY HIPAA / RECORDS ACCESS, AMENDMENT, AUDIT-TRAIL & LITIGATION-HOLD DEMAND — NON-COMPLAINT / NO ELECTION OF REMEDIES — ALL JUDICIAL & STATUTORY RIGHTS RESERVED\n\nDATE: [YYYY-MM-DD]\nTO: Health Information Management (HIM) / Privacy Officer / Risk Management\nFACILITY: [HOSPITAL / CLINIC NAME & ADDRESS]\nFROM: [FULL NAME]   DOB (ink): ___/___/_____   MRN: [MRN]\nADA WRITTEN-ONLY REPLY TO: [EMAIL]   MAILING ADDRESS: [ADDRESS]\n\nRE: 45 CFR §§ 164.524, 164.526, 164.312(b), 164.522(a)(1)(vi) [NY MHL § 33.16(g) / IL 740 ILCS 110/4(c)] — DISPUTED RECORD AMENDMENT, AMBIENT-AI-SCRIBE RAW PROVENANCE, ASTM E2147-18 AUDIT TRAIL & BARNES v. FELIX T-60M PRESERVATION HOLD\n\n1. DISPUTED ENTRIES (QUOTE VERBATIM):\n   - Date/Time / Author / Note Type: [YYYY-MM-DD HH:MM | Provider Name | ED/Progress/Discharge]\n   - Verbatim Disputed Text: [\"...\"]\n   - Objective Correction: [State objective facts, timestamped written messages, and verified baseline]\n\n2. MANDATORY STATUTORY DEMANDS:\n   (a) Amend Within 60 Days (45 CFR § 164.526(b)(2)): Remove unsupported, fabricated, copy-pasted, or AI-hallucinated assertions and any coerced consent characterizations.\n   (b) Permanent Statement of Disagreement (45 CFR § 164.526(d)(2)–(4); NY MHL § 33.16(g); 740 ILCS 110/4(c)): If ANY portion is denied, immediately attach the Statement of Disagreement below directly to the note so it propagates with every internal view, Care Everywhere / HIE export, insurer release, and court packet.\n   (c) ASTM E2147-18 Audit Trail & Ambient-AI-Scribe Raw Inputs (30 Days — 45 CFR §§ 164.524, 164.312(b)): Produce in native CSV/PDF:\n       (i) Every user ID, role, login, view, create, edit, sign, co-sign, addendum, and delete event with UTC/local timestamps and workstation IPs;\n       (ii) Copy-forward, SmartPhrase, and cloned-template provenance metadata; AND\n       (iii) ALL ambient-AI-scribe / LLM documentation raw audio recordings, raw ASR transcripts, prompts, system templates, hallucination/edit diffs, and clinician review-duration timestamps prior to signature.\n   (d) T-60m Pre-Incident WORM Preservation Hold (Barnes v. Felix, 605 U.S. 73 [2025]; FRCP 37(e); CPLR § 3126): Suspend all routine overwrite/purge schedules for the FULL 60 minutes PRIOR to and 15 minutes AFTER [INCIDENT DATE/TIME], covering corridor/threshold CCTV, security badge swipes, dispatch/bodycam, secure-chat messages, nursing flowsheets, and raw EHR drafts.\n   (e) Individual Licensure & Privacy Notice: Fabricated entries or unauthorized third-party disclosures trigger independent board/regulatory oversight (e.g., NY Educ. Law § 6509 / Exec. Law § 552; IL 225 ILCS 60/65/447; HHS OCR).\n\n3. STATEMENT OF DISAGREEMENT (ATTACH AUTOMATICALLY UPON ANY DENIAL):\n   \"I categorically dispute the accuracy of the flagged note(s) dated [DATE]. The entry mischaracterizes my baseline disability/communication needs, omits pre-incident context, and/or relies on unverified hearsay, template copy-forward, or AI-generated prose. Preserve and inspect the ASTM E2147-18 audit trail, raw ambient-AI-scribe inputs, and T-60m pre-incident video.\"\n\nSigned: ____________________________   Date: ___/___/202___\n```\n"}, "k12": {"label": "3. K-12 MDR & SDMA", "title": "IDEA Anti-Baiting Manifestation Determination (34 CFR § 300.530(e)(1)(ii)) & Age-18 SDMA Shield", "file": "templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md", "content": "# Blank K-12 `IDEA` Anti-Baiting `MDR` Defense (`34 CFR § 300.530(e)(1)(ii)`) & Age-18 `SDMA` Transition Shield\n\n> **CC0 Public-Domain Blank Template** — Not legal advice. For parents, guardians, advocates, and adult/transition-age students protecting autonomy against abusive `1:1` paraprofessional shadowing, provoked discipline, and unnecessary plenary guardianship.\n\n## Copy-Paste Template A — Anti-Baiting Manifestation Determination (`MDR`) & `IEP` Implementation Audit\n\n```text\nDATE: [YYYY-MM-DD]\nTO: Special Education Director / Principal / IEP Team Chair ([DISTRICT NAME])\nRE: EXPEDITED MDR OBJECTION, DIRECT-RESULT IEP-FAILURE NOTICE (34 CFR § 300.530(e)(1)(ii)) & T-60M PRESERVATION HOLD — [STUDENT INITIALS/ID]\n\nPursuant to IDEA (20 U.S.C. § 1415(k); 34 CFR § 300.530(e)(1)), any conduct alleged against [STUDENT] arising after verbal provocation, denied accommodations, sensory overload, or improper 1:1 paraprofessional/instructional-assistant (IA) shadowing MUST be analyzed under BOTH mandatory prongs:\n1. Prong (i) — Disability Relationship (34 CFR § 300.530(e)(1)(i)): Whether the reaction was caused by, or had a direct and substantial relationship to, the student's disability (including sensory overload, shutdown, or avoidance of cornering).\n2. Prong (ii) — Failure to Implement IEP (34 CFR § 300.530(e)(1)(ii)): Whether the conduct was the DIRECT RESULT of the district's failure to implement positive behavioral supports, de-escalation, sensory-break access, or written/async AT accommodations — OR failure to follow Least Restrictive Environment (LRE) fading rules (20 U.S.C. § 1412(a)(5)).\n\nMANDATORY REQUESTS:\n- Preserve immediately (FRCP 37(e) / state equivalents; Barnes v. Felix, 605 U.S. 73 [2025] totality principle) the FULL 60 minutes of pre-incident classroom/hallway video (where equipped under statutes such as TX Educ. Code § 29.022 / LA R.S. 17:1948), IA daily data logs, incident drafts, and staff email/radio messages prior to the alleged event.\n- Convene an IEP review to replace unmeasured, verbally escalating 1:1 adult hovering with an objective, time-bound IA-fading plan + student-controlled assistive technology (AT).\n- Do NOT generate or accept automated/AI-authored boilerplate IEP justifications unsupported by timestamped raw observation logs.\n\nAll responses strictly in writing to: [EMAIL]. Signed: [NAME / ROLE]\n```\n\n## Copy-Paste Template B — Age-of-Majority `SDMA` Anti-Guardianship Notice (`34 CFR § 300.320(c)`)\n\n```text\nDATE: [YYYY-MM-DD]\nTO: IEP Team / Transition Coordinator ([DISTRICT NAME])\nRE: STATUTORY TRANSFER-OF-RIGHTS NOTICE (34 CFR § 300.320(c)) & SUPPORTED DECISION-MAKING (SDMA) ALTERNATIVE TO PLENARY GUARDIANSHIP\n\nBeginning at least one (1) year before [STUDENT] reaches the age of majority (18 in most states), federal law (34 CFR § 300.320(c)) mandates informing the student of educational rights transferring directly to the student.\n\nPlease record permanently in the IEP Transition Plan:\n1. [STUDENT] retains full adult legal capacity and objects to any referral, school-form recommendation, or coercive pressure toward plenary adult guardianship.\n2. Less-restrictive statutory alternatives govern any requested support — e.g., Supported Decision-Making Agreement (SDMA: NY MHL Art. 82 / TX Est. Code Ch. 1357 / CA AB 1663 / Va. Code § 37.2-314.3 / IL equivalent), targeted Health Care Proxy, or HIPAA release limited strictly to chosen supporters.\n3. Track standard High School Diploma / credit-bearing graduation milestones — do NOT push alternate-track certificates or forced extra high-school retention years without the student's informed written consent.\n\nWritten confirmation requested within 10 business days to: [EMAIL]. Signed: [STUDENT / ADVOCATE]\n```\n"}, "conflict": {"label": "4. Payday / Acuity Freeze", "title": "Payday / Gift-Money Financial-Extortion, Rep-Payee Audit & Acuity-Conflict Collateral Bar", "file": "templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md", "content": "# Blank Payday / Gift-Money Financial-Extortion, Rep-Payee Misuse & Paid-Acuity Conflict-of-Interest Freeze\n\n> **CC0 Public-Domain Blank Template** — Not legal advice. Counters the common coercion cycle in which a financially conflicted relative, representative payee, or acuity-billed custodial operator triggers distress around gift funds/paydays and labels the target \"unstable\" to retain control over benefits, wages, or higher per-diem billing.\n\n```text\nPROCEDURAL POSTURE: CONFIDENTIAL CONFLICT-OF-INTEREST FREEZE & STATUTORY AUDIT REQUEST — NON-COMPLAINT / ALL JUDICIAL RIGHTS RESERVED\n\nDATE: [YYYY-MM-DD]\nTO: [Provider Privacy Officer / Hospital Risk Dept. / Case-Management Agency]\nCC: [Protection & Advocacy (P&A) Agency / State Aging & Adult Services Ombudsman — optional]\nRE: FINANCIAL CONFLICT-OF-INTEREST COLLATERAL BAR & NO-CONTACT RESTRICTION (18 U.S.C. § 1383a(a)(4); 42 U.S.C. § 408(a)(5); 45 CFR § 164.522(a)(1)(vi))\n\n1. COLLATERAL-INPUT FINANCIAL-CONFLICT BAR:\n   Please place a permanent alert in my file prohibiting clinicians, evaluators, caseworkers, or law enforcement from relying on uncorroborated \"instability,\" \"threat,\" or \"lack of capacity\" claims submitted by any individual or entity holding a direct financial stake in my:\n   - [ ] SSI/SSDI benefits or Representative Payee appointment (fraudulent misuse/diversion is a federal felony under 42 U.S.C. § 408(a)(5) & 18 U.S.C. § 1383a(a)(4));\n   - [ ] Wages, cash gifts, bank accounts, ABLE account, or trust distributions; OR\n   - [ ] Acuity-tiered Medicaid / waiver / shelter / facility per-diem billing rate (where a higher \"behavioral instability\" score increases operator reimbursement).\n\n2. MANDATORY ENDANGERED-PERSON PRIVACY LOCK (45 CFR §§ 164.502(g)(5), 164.522(a)(1)(vi)):\n   Do NOT contact, confirm location to, solicit \"collateral interviews\" from, or disclose medical/housing/financial records to: [NAME(S) OR \"estranged biological relatives / prior guardian / unauthorized payee\"]. Disclosing records contrary to this safety restriction violates HIPAA endangered-person rules and applicable state DV confidentiality statutes (e.g., NY SSL § 459-a).\n\n3. SSA / EXTERNAL ACCOUNTING CHECKS (FOR VICTIMS OF REP-PAYEE OR GUARDIANSHIP EXTORTION):\n   - Demand direct-deposit/bank-statement separation into an independent account (or state ABLE account) once capacity/payee review completes.\n   - Request SSA Representative Payee review/replacement via your local SSA office (or P&A Rep-Payee Audit Program: https://www.ssa.gov/payee/ — SSA OIG hotline: https://oig.ssa.gov/report/).\n   - Preserve timestamped texts/emails showing demands for money IMMEDIATELY BEFORE any call to police, EMS, or crisis lines (*Barnes v. Felix*, 605 U.S. 73 [2025] pre-incident totality).\n\nAll responses strictly in writing to: [EMAIL]. Signed: [FULL NAME / INITIALS]\n```\n"}, "wallet": {"label": "5. Print Wallet Card", "title": "Zero-Battery Cut-Out Statutory Wallet Card (Caniglia, Barnes v. Felix, ADA Written-Only)", "file": "templates/printable-zero-battery-wallet-card.md", "content": "# Printable Zero-Battery Statutory Wallet Card (Cut-Out & Laminate)\n\n> **Why keep this separate from your phone:** Phones run out of battery or get confiscated during arrests, shelters, or ER/CPEP intakes. Carry this laminated card in your ID sleeve.\n\n```text\n+----------------------------------------------------------------------+\n|  FRONT — HAND TO POLICE / EMS / TRIAGE (DO NOT SURRENDER PHONE)      |\n|----------------------------------------------------------------------|\n|  ADA TITLE II (28 CFR § 35.160) & 5TH AMENDMENT NOTICE:              |\n|  Communicate IN WRITING ONLY. Silence / flat affect / overload is    |\n|  my disability baseline — NOT psychosis, mania, or consent.          |\n|                                                                      |\n|  I DO NOT CONSENT TO:                                                |\n|  - Warrantless home entry / \"wellness check\" (Caniglia v. Strom,     |\n|    593 U.S. 194 [2021]; Payton v. New York, 445 U.S. 573 [1980]).    |\n|  - Searches, handset seizure, or voluntary psych admission.          |\n|  - [LIST REFUSED MEDS / ECT, e.g., D2 neuroleptics, valproate].      |\n|                                                                      |\n|  EVIDENCE HOLD: Preserve FULL T-60 min pre-incident CCTV/bodycam/    |\n|  dispatch & AI-scribe raw inputs (Barnes v. Felix, 605 U.S. 73).     |\n|  NO CONTACT: Do NOT call estranged relatives (45 CFR § 164.522).     |\n+----------------------------------------------------------------------+\n|  BACK — FILL IN PERMANENT INK BEFORE LAMINATING                      |\n|----------------------------------------------------------------------|\n|  Baseline Dx / Non-Psychotic Notes: _______________________________  |\n|  Health Care Agent Tel: ___________________ Alt: __________________  |\n|  NY MHLS (1st/2nd Dept): 212-779-1734 / 718-923-6300                 |\n|  IL IGAC Legal Advocacy Service: 312-793-5900                        |\n|  3-RULE REMINDER: (1) Keep deadbolt shut; (2) Trigger cloud GPS      |\n|  watch sharing; (3) Cut voice within ~50 ft of uniforms -> text.     |\n+----------------------------------------------------------------------+\n```\n"}};
+    let currentKey = "pad";
+    function selectTab(key) {
+      currentKey = key;
+      document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.key === key));
+      const t = TEMPLATES[key];
+      document.getElementById("tpl-title").textContent = t.title;
+      document.getElementById("tpl-body").textContent = t.content;
+      document.getElementById("raw-link").href = t.file;
+      const btn = document.getElementById("copy-btn");
+      btn.textContent = "Copy Template";
+      btn.classList.remove("copied");
+    }
+    async function copyCurrent() {
+      const txt = TEMPLATES[currentKey].content;
+      try {
+        await navigator.clipboard.writeText(txt);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = txt; document.body.appendChild(ta); ta.select();
+        document.execCommand("copy"); document.body.removeChild(ta);
+      }
+      const btn = document.getElementById("copy-btn");
+      btn.textContent = "Copied!";
+      btn.classList.add("copied");
+      setTimeout(() => { btn.textContent = "Copy Template"; btn.classList.remove("copied"); }, 2200);
+    }
+    selectTab("pad");
+  </script>
+</body>
+</html>

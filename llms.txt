@@ -1,0 +1,13 @@
+# Institutional Autonomy Shield (CC0)
+> Zero-PII, offline-ready public-domain citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, age-18 guardianship funnels, and financial-conflict exploitation.
+
+## Templates
+- [NY & IL Psychiatric PAD + Anti-Ultimatum Duress Voidance](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md)
+- [ASTM E2147-18 EHR + Ambient-AI-Scribe Raw-Input Audit Demand & T-60m Hold](templates/astm-e2147-ambient-ai-scribe-audit-demand.md)
+- [K-12 IDEA Anti-Baiting MDR (34 CFR 300.530(e)(1)(ii)) & Age-18 SDMA Shield](templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md)
+- [Payday / Gift-Money Financial-Extortion & Acuity-Conflict Freeze](templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md)
+- [Printable Zero-Battery Statutory Wallet Card](templates/printable-zero-battery-wallet-card.md)
+
+## Live Web App
+- https://xrw3331.github.io/institutional-autonomy-shield/
+- Companion NYC Shelter Rights Kit: https://xrw3331.github.io/nyc-shelter-rights-kit/
