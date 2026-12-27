@@ -1,10 +1,10 @@
-# Institutional Autonomy Shield `v2.2` — 50-State U.S. & Global 11-Region Hub (`CC0-1.0`)
+# Institutional Autonomy Shield `v2.3` — 50-State U.S. & Global 11-Region Hub (`CC0-1.0`)
 
 **A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI, anti-baiting, and anti-peer-bullying citizen toolkit covering all 50 U.S. states, DC/territories, EU/EEA, UK, Canada, Australia/NZ, and `UN CRPD` jurisdictions.**
 
 Live offline-ready hub: **https://xrw3331.github.io/institutional-autonomy-shield/**
 
-## Included Blank Zero-PII Templates (`9` Interactive Tabs)
+## Included Blank Zero-PII Templates (`10` Interactive Tabs + Offline `SHA-256` / `IPFS CIDv1` Evidence Locker)
 1. **U.S. 50-State Universal Federal Floor, 57-Jurisdiction P&A Network & All-Party Wiretap Matrix** ([`templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md`](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md))
 2. **International Autonomy & AI-Audit Pack (EU GDPR/AI Act, UK MCA/MHA 2025, Canada, AU NDIS, UN CRPD)** ([`templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md`](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md))
 3. **NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline** ([`templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md`](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md))
@@ -14,6 +14,7 @@ Live offline-ready hub: **https://xrw3331.github.io/institutional-autonomy-shiel
 7. **Zero-Battery Cut-Out Statutory Wallet Card (Caniglia, Barnes v. Felix, ADA Written-Only)** ([`templates/printable-zero-battery-wallet-card.md`](templates/printable-zero-battery-wallet-card.md))
 8. **Employee Personal Non-Indemnification & ONC HTI-5 / State Clinical-AI Provenance Notice** ([`templates/employee-personal-non-indemnification-and-hti5-ai-notice.md`](templates/employee-personal-non-indemnification-and-hti5-ai-notice.md))
 9. **Peer-Harassment Single-Room RA (Wetzel / Francis Bypass) & Luna Perez v. Sturgis ADA Damages Notice** ([`templates/peer-harassment-single-room-ra-and-perez-ada-damages-notice.md`](templates/peer-harassment-single-room-ra-and-perez-ada-damages-notice.md))
+10. **Bailment Storage Seal, `30+`-Day Anti-Lockout, Acoustic Constructive-Eviction & Non-Ephemeral Evidence Notice** ([`templates/bailment-storage-occupancy-and-acoustic-evidence-locker.md`](templates/bailment-storage-occupancy-and-acoustic-evidence-locker.md)) + **Offline Client-Side `SHA-256` / `IPFS CIDv1` (`bafkrei...`) Evidence Locker** (`connect-src 'none'`)
 
 ## Global 11-Region Citizen-Shield Directory (GitHub Pages + Public Google Docs)
 

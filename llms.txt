@@ -1,7 +1,7 @@
-# Institutional Autonomy Shield v2.2 (CC0 — U.S. 50-State & Global 11-Region Hub)
+# Institutional Autonomy Shield v2.3 (CC0 — U.S. 50-State & Global 11-Region Hub)
 > Zero-PII, offline-ready public-domain citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, peer bullying, age-18 guardianship funnels, and financial-conflict exploitation.
 
-## Templates (9)
+## Templates (10) + Offline Evidence Locker
 - [U.S. 50-State Universal Federal Floor, 57-Jurisdiction P&A Network & All-Party Wiretap Matrix](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md)
 - [International Autonomy & AI-Audit Pack (EU GDPR/AI Act, UK MCA/MHA 2025, Canada, AU NDIS, UN CRPD)](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md)
 - [NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md)
@@ -11,6 +11,7 @@
 - [Zero-Battery Cut-Out Statutory Wallet Card (Caniglia, Barnes v. Felix, ADA Written-Only)](templates/printable-zero-battery-wallet-card.md)
 - [Employee Personal Non-Indemnification & ONC HTI-5 / State Clinical-AI Provenance Notice](templates/employee-personal-non-indemnification-and-hti5-ai-notice.md)
 - [Peer-Harassment Single-Room RA (Wetzel / Francis Bypass) & Luna Perez v. Sturgis ADA Damages Notice](templates/peer-harassment-single-room-ra-and-perez-ada-damages-notice.md)
+- [Bailment Storage Seal, 30+-Day Anti-Lockout, Acoustic Constructive-Eviction & Non-Ephemeral Evidence Notice](templates/bailment-storage-occupancy-and-acoustic-evidence-locker.md)
 
 ## Global 11-Region Citizen-Shield Kits
 - [NYC & NYS v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/) | [Public Guide Doc](https://docs.google.com/document/d/11RgFC3c6n6eGHvLrOtFt5uGN_9n92c6k8PunnwDD3T4/edit)
