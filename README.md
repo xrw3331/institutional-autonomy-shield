@@ -1,25 +1,34 @@
-# Institutional Autonomy Shield `v2.1` — 50-State U.S. & International (`CC0-1.0`)
+# Institutional Autonomy Shield `v2.2` — 50-State U.S. & Global 11-Region Hub (`CC0-1.0`)
 
-**A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI and anti-baiting citizen toolkit covering all 50 U.S. states, DC/territories, EU/EEA, UK, Canada, Australia/NZ, and `UN CRPD` jurisdictions.**
+**A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI, anti-baiting, and anti-peer-bullying citizen toolkit covering all 50 U.S. states, DC/territories, EU/EEA, UK, Canada, Australia/NZ, and `UN CRPD` jurisdictions.**
 
-Live offline-ready web app: **https://xrw3331.github.io/institutional-autonomy-shield/**
+Live offline-ready hub: **https://xrw3331.github.io/institutional-autonomy-shield/**
 
-## Included Blank Zero-PII Templates (`8` Tabs)
-1. **U.S. 50-State Universal Federal Floor (`templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md`):** `PSDA` (`42 U.S.C. § 1395cc(f)`), `CMS` (`42 CFR §§ 482.13, 482.24`), `HIPAA`, `HCBS` lockable doors (`42 CFR § 441.301(c)(4)(vi)(B)`), `57`-jurisdiction `PAIMI/PADD` `P&A` escalation, and the **all-party audio wiretap OPSEC matrix** (`14` jurisdictions flagged).
-2. **International `EU/UK/CA/AU/CRPD` Pack (`templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md`):**
-   - **EU/EEA:** `GDPR Art. 15` (*Pankki S* `C-579/21` audit logs + *FT v. DW* `C-307/22` free copy), `EU AI Act` (`Art. 5, 12, 50`), `ECHR Art. 8`.
-   - **UK:** `MCA 2005 ss. 24–26 ADRT` + `MHA 2025 (c. 33)` `ACD`/Nominated Person/`IMHA` + `UK GDPR` `SAR`.
-   - **Canada:** *Starson v. Swayze* (`2003 SCC 32`), `PHIPA` lock-box & audit logs (`O. Reg. 329/04 s. 6.2`).
-   - **Australia / NZ:** `NDIS Restrictive Practices Rules 2018`, `Vic. MHWA 2022` Advance Statement, `APP 12/13`.
-   - **Global:** `UN CRPD` Articles `12, 14, 15, 17, 19`.
-3. **NY & IL Psychiatric `PAD` + Binary-Ultimatum Duress Voidance** (`templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md`).
-4. **`ASTM E2147-18` EHR & Ambient-AI-Scribe Raw-Input Audit Demand + `T-60m` Hold** (`templates/astm-e2147-ambient-ai-scribe-audit-demand.md`).
-5. **K-12 `IDEA` Anti-Baiting `MDR` (`34 CFR § 300.530(e)(1)(ii)`) & Age-18 `SDMA` Shield** (`templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md`).
-6. **Payday / Gift-Money Financial-Extortion & Paid-Acuity Conflict Freeze** (`templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md`).
-7. **Printable Zero-Battery Statutory Wallet Card** (`templates/printable-zero-battery-wallet-card.md`).
-8. **Employee Personal Non-Indemnification & `ONC HTI-5` / State Clinical-AI Provenance Notice** (`templates/employee-personal-non-indemnification-and-hti5-ai-notice.md`): `NYC GML § 50-k(2)–(3)`, `NY POL §§ 17(3)(a), 18(4)(b)`, `5 ILCS 350/2(b)`, `Cal. Gov't Code §§ 825, 995.2`, `Tex. CPRC § 104.002`, individual licensure exposure, *Barnes v. Felix* `T-60m` preservation, and `Dec. 28, 2026` `ONC HTI-5` vs. `Jan. 1, 2027` `TX TRAIGA` / `CA AB 316` / `CO SB 26-189` raw-input audit demand.
+## Included Blank Zero-PII Templates (`9` Interactive Tabs)
+1. **U.S. 50-State Universal Federal Floor, 57-Jurisdiction P&A Network & All-Party Wiretap Matrix** ([`templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md`](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md))
+2. **International Autonomy & AI-Audit Pack (EU GDPR/AI Act, UK MCA/MHA 2025, Canada, AU NDIS, UN CRPD)** ([`templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md`](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md))
+3. **NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline** ([`templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md`](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md))
+4. **ASTM E2147-18 EHR, Ambient-AI-Scribe Raw Inputs & Barnes v. Felix T-60m Preservation Hold** ([`templates/astm-e2147-ambient-ai-scribe-audit-demand.md`](templates/astm-e2147-ambient-ai-scribe-audit-demand.md))
+5. **IDEA Anti-Baiting Manifestation Determination (34 CFR § 300.530(e)(1)(ii)) & Age-18 SDMA Shield** ([`templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md`](templates/k12-idea-anti-baiting-mdr-and-age18-sdma.md))
+6. **Payday / Gift-Money Financial-Extortion, Rep-Payee Audit & Acuity-Conflict Collateral Bar** ([`templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md`](templates/payday-extortion-rep-payee-and-acuity-conflict-freeze.md))
+7. **Zero-Battery Cut-Out Statutory Wallet Card (Caniglia, Barnes v. Felix, ADA Written-Only)** ([`templates/printable-zero-battery-wallet-card.md`](templates/printable-zero-battery-wallet-card.md))
+8. **Employee Personal Non-Indemnification & ONC HTI-5 / State Clinical-AI Provenance Notice** ([`templates/employee-personal-non-indemnification-and-hti5-ai-notice.md`](templates/employee-personal-non-indemnification-and-hti5-ai-notice.md))
+9. **Peer-Harassment Single-Room RA (Wetzel / Francis Bypass) & Luna Perez v. Sturgis ADA Damages Notice** ([`templates/peer-harassment-single-room-ra-and-perez-ada-damages-notice.md`](templates/peer-harassment-single-room-ra-and-perez-ada-damages-notice.md))
 
-## Companion Kit
-- **NYC Shelter Rights, `$0` *Butler* Single-Room Transfer & `T-60m` Guard-Liability Kit:** https://xrw3331.github.io/nyc-shelter-rights-kit/
+## Global 11-Region Citizen-Shield Directory (GitHub Pages + Public Google Docs)
+
+| Region | Live Offline-Ready Web App | Public Google Doc Guide |
+| :--- | :--- | :--- |
+| **NYC & New York State (`US-NY`)** | [nyc-shelter-rights-kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/) | [NYC Public Guide Doc](https://docs.google.com/document/d/11RgFC3c6n6eGHvLrOtFt5uGN_9n92c6k8PunnwDD3T4/edit) |
+| **Chicago & Illinois (US-IL)** | [chicago-il-shelter-autonomy-kit](https://xrw3331.github.io/chicago-il-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1aOMhPvshvsx5Z7eGVnP97cTSHcp52rGSCtZ92zJzsIM/edit) |
+| **California — SF & LA (US-CA)** | [california-shelter-autonomy-kit](https://xrw3331.github.io/california-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/13ArwHyB38XQgXTOofUtVdvCF-nc7xuLtR7BkFumgbxk/edit) |
+| **Texas (US-TX)** | [texas-shelter-autonomy-kit](https://xrw3331.github.io/texas-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1QXpSsuwoUyI5sQqd750ANMcyyokiVBD0GeAoSoCgt0g/edit) |
+| **Seattle, WA & Oregon (US-WA-OR)** | [seattle-wa-shelter-autonomy-kit](https://xrw3331.github.io/seattle-wa-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1VFGfC7QDTq0uhqdmn3ccVx2t92fTOfUyOLVcYWuqlgo/edit) |
+| **Colorado (US-CO)** | [colorado-shelter-autonomy-kit](https://xrw3331.github.io/colorado-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1w2-532DkdXoGr7jun6EfQAfcO5phhoGILZtZnYUxmgk/edit) |
+| **D.C., Philadelphia & Boston (US-DC-PA-MA)** | [dc-pa-ma-shelter-autonomy-kit](https://xrw3331.github.io/dc-pa-ma-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1OYm2yvzDqNWIN_KPWkTy_BfSYhxTJtPQsf9pVw6ttVw/edit) |
+| **European Union & EEA (EU-EEA)** | [eu-eea-autonomy-and-housing-kit](https://xrw3331.github.io/eu-eea-autonomy-and-housing-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1Wk6RAKxgWHsP1bMnUgZBFcPqZ1kF57UPtRqXfOCJvBc/edit) |
+| **United Kingdom (UK)** | [uk-shelter-and-mha-autonomy-kit](https://xrw3331.github.io/uk-shelter-and-mha-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1nRq7VZrTiojefQ_-tthYKyzOxej7Pn7IN4wpKBJNReE/edit) |
+| **Canada (CA)** | [canada-housing-and-phipa-autonomy-kit](https://xrw3331.github.io/canada-housing-and-phipa-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/103-s7hyfU4rMb01srozznxp74YN9-An0IT-e4xmsn0Y/edit) |
+| **Australia & NZ (AU-NDIS)** | [australia-ndis-and-housing-autonomy-kit](https://xrw3331.github.io/australia-ndis-and-housing-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1Fxswl9eh0gnCUOjKENSTpX6wRbPjAF6igeW1qfMg_wU/edit) |
 
 *Public-domain (`CC0-1.0`) general statutory information and blank self-help templates only — not individualized legal or medical advice. Verify state/national witnessing and audio-recording statutes locally before signing or recording.*
