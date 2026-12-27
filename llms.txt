@@ -1,7 +1,7 @@
-# Institutional Autonomy Shield v2.5 (CC0 — U.S. 50-State & Global 11-Region Hub)
+# Institutional Autonomy Shield v2.6 (CC0 — U.S. 50-State & Global 11-Region Hub)
 > Zero-PII, offline-ready public-domain citizen defense templates countering ambient AI chart fabrication, coerced medication ultimatums, staff/paraprofessional baiting, peer bullying, age-18 guardianship funnels, and financial-conflict exploitation.
 
-## Templates (12) + Offline Evidence Locker
+## Templates (13) + Offline Evidence Locker
 - [U.S. 50-State Universal Federal Floor, 57-Jurisdiction P&A Network & All-Party Wiretap Matrix](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md)
 - [International Autonomy & AI-Audit Pack (EU GDPR/AI Act, UK MCA/MHA 2025, Canada, AU NDIS, UN CRPD)](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md)
 - [NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md)
@@ -14,6 +14,7 @@
 - [Bailment Storage Seal, 30+-Day Anti-Lockout, Acoustic Constructive-Eviction & Non-Ephemeral Evidence Notice](templates/bailment-storage-occupancy-and-acoustic-evidence-locker.md)
 - [Outpatient Trauma-Therapist Vetting Script, Segregated Psychotherapy Notes & Zero-AI-Scribe Rider](templates/outpatient-therapist-vetting-psychotherapy-notes-and-no-ai-scribe.md)
 - [CA Hospital Homeless-Discharge (SB 1152) & Anti-Room-and-Board-Loan Notice](templates/hospital-sb1152-homeless-discharge-and-anti-rb-loan-notice.md)
+- [ER Phone Retention, Clean Valuables Pouch, Anti-Coercive-Catheterization & Youth Psych-Objection Notice](templates/er-phone-retention-valuables-bailee-and-anti-coercive-catheter-notice.md)
 
 ## Global 11-Region Citizen-Shield Kits
 - [NYC & NYS v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/) | [Public Guide Doc](https://docs.google.com/document/d/11RgFC3c6n6eGHvLrOtFt5uGN_9n92c6k8PunnwDD3T4/edit)

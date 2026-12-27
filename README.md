@@ -1,10 +1,10 @@
-# Institutional Autonomy Shield `v2.5` — 50-State U.S. & Global 11-Region Hub (`CC0-1.0`)
+# Institutional Autonomy Shield `v2.6` — 50-State U.S. & Global 11-Region Hub (`CC0-1.0`)
 
 **A zero-backend, zero-tracker, public-domain (`CC0-1.0`) counter-AI, anti-baiting, and anti-peer-bullying citizen toolkit covering all 50 U.S. states, DC/territories, EU/EEA, UK, Canada, Australia/NZ, and `UN CRPD` jurisdictions.**
 
 Live offline-ready hub: **https://xrw3331.github.io/institutional-autonomy-shield/**
 
-## Included Blank Zero-PII Templates (`12` Interactive Tabs + Offline `SHA-256` / `IPFS CIDv1` Evidence Locker)
+## Included Blank Zero-PII Templates (`13` Interactive Tabs + Offline `SHA-256` / `IPFS CIDv1` Evidence Locker)
 1. **U.S. 50-State Universal Federal Floor, 57-Jurisdiction P&A Network & All-Party Wiretap Matrix** ([`templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md`](templates/us-50-state-universal-pad-pa-and-wiretap-matrix.md))
 2. **International Autonomy & AI-Audit Pack (EU GDPR/AI Act, UK MCA/MHA 2025, Canada, AU NDIS, UN CRPD)** ([`templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md`](templates/international-eu-uk-ca-au-crpd-autonomy-and-ai-audit-pack.md))
 3. **NY & IL Psychiatric PAD, Binary-Ultimatum Duress Voidance & Autonomic Meltdown Baseline** ([`templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md`](templates/ny-il-psychiatric-pad-and-anti-ultimatum-duress.md))
@@ -36,3 +36,5 @@ Live offline-ready hub: **https://xrw3331.github.io/institutional-autonomy-shiel
 *Public-domain (`CC0-1.0`) general statutory information and blank self-help templates only — not individualized legal or medical advice. Verify state/national witnessing and audio-recording statutes locally before signing or recording.*
 
 12. **CA Hospital Homeless-Discharge (`SB 1152`) & Anti-Room-and-Board-Loan / `SSI`-Assignment Notice** ([`templates/hospital-sb1152-homeless-discharge-and-anti-rb-loan-notice.md`](templates/hospital-sb1152-homeless-discharge-and-anti-rb-loan-notice.md))
+
+13. **ER Assistive-Phone Retention, Clean Valuables Custody, Anti-Coercive-Catheterization / Toileting Privacy & Youth Psychiatric-Objection Notice** ([`templates/er-phone-retention-valuables-bailee-and-anti-coercive-catheter-notice.md`](templates/er-phone-retention-valuables-bailee-and-anti-coercive-catheter-notice.md))
